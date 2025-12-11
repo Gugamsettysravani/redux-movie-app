@@ -35,11 +35,13 @@ const Home = () => {
   }, [dispatch]);
 
   return (
-    <div className='flex flex-wrap'>
-      {movies?.length > 0 &&
-        movies.map((movie) => (
-          <MovieCard key={movie.imdbID} data={movie} />
-        ))}
+    <div className='px-2 sm:px-4 md:px-6 py-4'>
+      <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4'>
+        {movies?.length > 0 &&
+          movies.map((movie) => (
+            <MovieCard key={movie.imdbID} data={movie} />
+          ))}
+      </div>
     </div>
   );
 };

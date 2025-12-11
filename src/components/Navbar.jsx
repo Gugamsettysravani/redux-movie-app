@@ -26,37 +26,37 @@ const Navbar = () => {
 
   return (
     <div>
-      <nav className="bg-gray-800 text-white px-6 py-4 flex flex-col sm:flex-row sm:justify-between sm:items-center">
-        <h1 className="text-2xl font-bold mb-2 sm:mb-0 cursor-pointer">
+      <nav className="bg-gray-800 text-white px-4 sm:px-6 py-3 sm:py-4 flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4 sm:gap-0">
+        <h1 className="text-xl sm:text-2xl font-bold cursor-pointer">
           MovieApp
         </h1>
-        <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+        <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4 w-full sm:w-auto">
           <input
             type="text"
             id="search"
             placeholder="Search movies..."
             onChange={searchbyMovies}
-            className="bg-gray-800 text-white px-4 py-2 rounded placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="bg-gray-700 text-white px-3 sm:px-4 py-2 rounded placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 text-sm sm:text-base w-full sm:w-auto"
           />
 
           <button
             onClick={flitered}
-            className="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded transition-colors duration-200"
+            className="bg-blue-600 hover:bg-blue-700 px-3 sm:px-4 py-2 rounded transition-colors duration-200 text-sm sm:text-base w-full sm:w-auto"
           >
             Search
           </button>
 
           
           
-          <ul className="flex space-x-4">
+          <ul className="flex flex-col sm:flex-row sm:space-x-4 space-y-2 sm:space-y-0 text-sm sm:text-base">
             <li>
-              <Link to="/" className="hover:text-gray-300 font-semibold cursor-pointer">
+              <Link to="/" className="hover:text-gray-300 font-semibold cursor-pointer block">
 
                 Home
               </Link>
             </li>
             <li>
-              <Link to="/favorites" className="hover:text-gray-300 font-semibold cursor-pointer">
+              <Link to="/favorites" className="hover:text-gray-300 font-semibold cursor-pointer block">
                 Favorites({favoritesCount})
               </Link>
             </li>
@@ -65,7 +65,7 @@ const Navbar = () => {
 
           <select
             id="genre" onChange={e=>dispatch(setType(e.target.value))}
-            className="bg-gray-800 cursor-pointer text-white px-4 py-2 rounded hover:bg-gray-700 focus:outline-none"
+            className="bg-gray-700 cursor-pointer text-white px-3 sm:px-4 py-2 rounded hover:bg-gray-600 focus:outline-none text-sm sm:text-base w-full sm:w-auto"
           >
             <option value="">All Types</option>
             <option value="movie">Movie</option>

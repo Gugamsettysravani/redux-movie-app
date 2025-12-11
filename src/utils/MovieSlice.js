@@ -33,6 +33,12 @@ const MovieSlice=createSlice({
         state.favorites.push(movie);
       }
     },
+    removeFavorite: (state, action) => {
+      const movieId = action.payload;
+      state.favorites = state.favorites.filter(
+        (fav) => fav.imdbID !== movieId
+      );
+    },
   },
 
 
@@ -41,5 +47,5 @@ const MovieSlice=createSlice({
     
 })
 
-export const {setMovies,searchValue,filterValue,setType,addFavorite}=MovieSlice.actions;
+export const {setMovies,searchValue,filterValue,setType,addFavorite,removeFavorite}=MovieSlice.actions;
 export default MovieSlice.reducer;

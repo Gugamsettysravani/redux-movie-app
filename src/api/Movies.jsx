@@ -4,7 +4,7 @@ import { searchValue } from "../utils/MovieSlice";
 
 // Thunk action creator
 export const getMovies = () => async (dispatch) => {
-    const url = "https://www.omdbapi.com/?i=tt3896198&apikey=ffa2507e&s=horror";
+    const url = "https://www.omdbapi.com/?i=tt3896198&apikey=ffa2507e&s=comedy";
     try {
         const { data } = await axios.get(url);
         console.log("data", data);
